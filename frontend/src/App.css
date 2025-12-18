@@ -1,0 +1,145 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", system-ui, sans-serif;
+}
+
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(
+      circle at top left,
+      #e0e7ff,
+      transparent 40%
+    ),
+    radial-gradient(circle at bottom right, #b0d3f1, transparent 40%),
+    linear-gradient(135deg, #e0e7ff, #d6dcf1);
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+.card {
+  width: 100%;
+  max-width: 520px;
+  background: rgba(219, 35, 35, 0.06);
+  backdrop-filter: blur(18px);
+  border-radius: 20px;
+  padding: 40px 30px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+
+.title {
+  font-size: 30px;
+  font-weight: 700;
+  color: #186eb9;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #054985;
+  margin-top: 8px;
+  margin-bottom: 30px;
+}
+
+
+.input-group {
+  display: flex;
+  gap: 12px;
+}
+
+.input-box {
+  flex: 1;
+  padding: 14px 16px;
+  font-size: 15px;
+  border-radius: 12px;
+  border: 1px solid #000;
+  outline: none;
+  background: rgba(0, 0, 0, 0.02);
+  color: #000;
+  transition: all 0.25s ease;
+}
+
+.input-box::placeholder {
+  color: #475569;
+}
+
+.input-box:focus {
+  border-color: #57a0e0;
+  box-shadow: 0 0 0 3px #305678;
+}
+
+
+button {
+  all: unset;
+}
+
+.generate-btn {
+  padding: 14px 22px;
+  border-radius: 12px;
+  background: #186eb9;
+  color: #fff; 
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.generate-btn:hover {
+  transform: translateY(-2px);
+  background: #5793c7;
+}
+  
+.generate-btn:active {
+  transform: scale(0.96);
+}
+
+.code-wrapper {
+  width: 100%;
+  max-width: 900px;
+  margin-top: 50px;
+}
+
+.code-header {
+  background: #3778b0;
+  color: #fff;
+  padding: 12px 18px;
+  font-size: 13px;
+  border-radius: 12px 12px 0 0;
+}
+
+.code-box {
+  background: #5596cf;
+  color: #e5e7eb;
+  padding: 25px;
+  font-size: 14px;
+  line-height: 1.7;
+  border-radius: 0 0 16px 16px;
+  overflow-x: auto;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+}
+
+
+@media (max-width: 520px) {
+  .card {
+    padding: 30px 20px;
+  }
+
+  .input-group {
+    flex-direction: column;
+  }
+
+  .generate-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
